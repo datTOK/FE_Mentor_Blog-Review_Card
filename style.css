@@ -1,0 +1,75 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(47, 88%, 63%);
+}
+
+img{
+    width: 350px;
+    border-radius: 15px;
+}
+
+.card{
+    background-color: white;
+    width: 350px;
+    border-radius: 10px;
+    font-family: 'Figtree', sans-serif;
+    margin: auto;
+    margin-top: 100px;
+    padding: 20px;
+    border: 2px solid hsl(240, 100%, 5%);
+    box-shadow: 5px 10px 0px hsl(240, 100%, 5%);
+}
+
+h2{
+    font-size: 16px;
+    background-color: hsl(47, 88%, 63%);
+    border-radius: 10px;
+    width: 30%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+h1{
+    font-size: 28px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: hsl(240, 100%, 5%);
+}
+
+.intro{
+    color: hsl(0, 0%, 42%);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.avatar-container{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.avatar-image{
+    width: 40px;
+    border-radius: 50%;
+    border: 2px solid hsl(240, 100%, 5%);
+}
+
+.avatar-text{
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    line-height: 1px;
+}
+
+.text1{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.text2{
+    font-size: 12px;
+}
